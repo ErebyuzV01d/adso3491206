@@ -7,9 +7,11 @@
     <link rel="stylesheet" href="../src/css/styles.css">
     <style>
         figure.frame{
-            height: calc(42 * 20px); /* Y:42 */
-            width: calc(27 * 20px); /* X:27 */
-            margin: 2 rem auto;
+            height: calc(24 * 20px); /* Y:24 */
+            width: calc(24 * 20px); /* X:24 */
+            background-color: #cdbc9a; /* fondo beige */
+            position: relative;
+            margin: 2rem auto;
             zoom: 0.60;
             transition: all 0.4s ease-in;
             &:hover{
@@ -21,23 +23,234 @@
             opacity: 0.4;
             z-index: 2;
             margin-top: -20px;
-            background-color: #cdbc9a;
-            height: calc(42 * 20px); /* Y:42 */
+            height: calc(24 * 20px); /* Y:24 */
         }
         div.smokingrat{
             background-color: #cdbc9a;
             height: 20px;
             width: 20px;
-            box-shadow: 20px 0px 0 0 #cdbc9a,
-                        40px 0px 0 0 #cdbc9a,
-                        60px 0px 0 0 #cdbc9a,
-                        80px 0px 0 0 #cdbc9a,
-                        100px 0px 0 0 #cdbc9a,
-                        120px 0px 0 0 #cdbc9a,
-                        140px 0px 0 0 #cdbc9a,
-                        160px 0px 0 0 #cdbc9a,
-                        180px 0px 0 0 #cdbc9a,
-                        200px 0px 0 0 #cdbc9a;
+            box-shadow:
+                260px 20px 0 0 #28241f,
+                240px 40px 0 0 #28241f,
+                260px 40px 0 0 #28241f,
+                120px 60px 0 0 #28241f,
+                140px 60px 0 0 #28241f,
+                180px 60px 0 0 #28241f,
+                200px 60px 0 0 #28241f,
+                220px 60px 0 0 #28241f,
+                240px 60px 0 0 #28241f,
+                260px 60px 0 0 #28241f,
+                100px 80px 0 0 #28241f,
+                120px 80px 0 0 #4c4030,
+                140px 80px 0 0 #4c4030,
+                160px 80px 0 0 #28241f,
+                180px 80px 0 0 #28241f,
+                200px 80px 0 0 #4c4030,
+                220px 80px 0 0 #4c4030,
+                240px 80px 0 0 #28241f,
+                260px 80px 0 0 #28241f,
+                100px 100px 0 0 #28241f,
+                120px 100px 0 0 #4c4030,
+                140px 100px 0 0 #4c4030,
+                160px 100px 0 0 #28241f,
+                180px 100px 0 0 #4c4030,
+                200px 100px 0 0 #4c4030,
+                220px 100px 0 0 #4c4030,
+                240px 100px 0 0 #4c4030,
+                260px 100px 0 0 #4c4030,
+                280px 100px 0 0 #28241f,
+                120px 120px 0 0 #28241f,
+                140px 120px 0 0 #4c4030,
+                160px 120px 0 0 #28241f,
+                180px 120px 0 0 #4c4030,
+                200px 120px 0 0 #4c4030,
+                220px 120px 0 0 #4c4030,
+                240px 120px 0 0 #4c4030,
+                260px 120px 0 0 #4c4030,
+                280px 120px 0 0 #28241f,
+                300px 120px 0 0 #28241f,
+                140px 140px 0 0 #28241f,
+                160px 140px 0 0 #4c4030,
+                180px 140px 0 0 #4c4030,
+                200px 140px 0 0 #4c4030,
+                220px 140px 0 0 #4c4030,
+                240px 140px 0 0 #4c4030,
+                260px 140px 0 0 #4c4030,
+                280px 140px 0 0 #4c4030,
+                300px 140px 0 0 #28241f,
+                120px 160px 0 0 #28241f,
+                140px 160px 0 0 #28241f,
+                160px 160px 0 0 #4c4030,
+                180px 160px 0 0 #4c4030,
+                200px 160px 0 0 #4c4030,
+                220px 160px 0 0 #4c4030,
+                240px 160px 0 0 #4c4030,
+                260px 160px 0 0 #4c4030,
+                280px 160px 0 0 #4c4030,
+                300px 160px 0 0 #4c4030,
+                320px 160px 0 0 #28241f,
+                120px 180px 0 0 #28241f,
+                140px 180px 0 0 #28241f,
+                160px 180px 0 0 #4c4030,
+                180px 180px 0 0 #28241f,
+                200px 180px 0 0 #4c4030,
+                220px 180px 0 0 #4c4030,
+                240px 180px 0 0 #28241f,
+                260px 180px 0 0 #28241f,
+                280px 180px 0 0 #28241f,
+                300px 180px 0 0 #28241f,
+                320px 180px 0 0 #28241f,
+                120px 200px 0 0 #28241f,
+                140px 200px 0 0 #28241f,
+                160px 200px 0 0 #4c4030,
+                180px 200px 0 0 #4c4030,
+                200px 200px 0 0 #28241f,
+                220px 200px 0 0 #28241f,
+                240px 200px 0 0 #28241f,
+                260px 200px 0 0 #28241f,
+                320px 200px 0 0 #28241f,
+                120px 220px 0 0 #28241f,
+                140px 220px 0 0 #28241f,
+                160px 220px 0 0 #4c4030,
+                180px 220px 0 0 #4c4030,
+                200px 220px 0 0 #28241f,
+                220px 220px 0 0 #4c4030,
+                240px 220px 0 0 #4c4030,
+                260px 220px 0 0 #4c4030,
+                280px 220px 0 0 #28241f,
+                340px 220px 0 0 #28241f,
+                120px 240px 0 0 #28241f,
+                140px 240px 0 0 #28241f,
+                160px 240px 0 0 #4c4030,
+                180px 240px 0 0 #4c4030,
+                200px 240px 0 0 #28241f,
+                220px 240px 0 0 #4c4030,
+                240px 240px 0 0 #4c4030,
+                260px 240px 0 0 #4c4030,
+                280px 240px 0 0 #28241f,
+                300px 240px 0 0 #28241f,
+                360px 240px 0 0 #28241f,
+                120px 260px 0 0 #28241f,
+                140px 260px 0 0 #28241f,
+                160px 260px 0 0 #4c4030,
+                180px 260px 0 0 #4c4030,
+                200px 260px 0 0 #4c4030,
+                220px 260px 0 0 #4c4030,
+                240px 260px 0 0 #28241f,
+                320px 260px 0 0 #28241f,
+                380px 260px 0 0 #28241f,
+                120px 280px 0 0 #28241f,
+                140px 280px 0 0 #28241f,
+                160px 280px 0 0 #4c4030,
+                180px 280px 0 0 #4c4030,
+                200px 280px 0 0 #4c4030,
+                220px 280px 0 0 #4c4030,
+                240px 280px 0 0 #4c4030,
+                260px 280px 0 0 #28241f,
+                340px 280px 0 0 #28241f,
+                400px 280px 0 0 #28241f,
+                120px 300px 0 0 #28241f,
+                140px 300px 0 0 #28241f,
+                160px 300px 0 0 #4c4030,
+                180px 300px 0 0 #4c4030,
+                200px 300px 0 0 #4c4030,
+                220px 300px 0 0 #4c4030,
+                240px 300px 0 0 #4c4030,
+                260px 300px 0 0 #28241f,
+                280px 300px 0 0 #28241f,
+                360px 300px 0 0 #28241f,
+                400px 300px 0 0 #4c4030,
+                420px 300px 0 0 #28241f,
+                120px 320px 0 0 #28241f,
+                140px 320px 0 0 #28241f,
+                160px 320px 0 0 #4c4030,
+                180px 320px 0 0 #4c4030,
+                200px 320px 0 0 #4c4030,
+                220px 320px 0 0 #4c4030,
+                240px 320px 0 0 #4c4030,
+                260px 320px 0 0 #28241f,
+                280px 320px 0 0 #28241f,
+                380px 320px 0 0 #28241f,
+                400px 320px 0 0 #28241f,
+                420px 320px 0 0 #28241f,
+                120px 340px 0 0 #28241f,
+                140px 340px 0 0 #28241f,
+                160px 340px 0 0 #4c4030,
+                180px 340px 0 0 #4c4030,
+                200px 340px 0 0 #4c4030,
+                220px 340px 0 0 #4c4030,
+                240px 340px 0 0 #4c4030,
+                260px 340px 0 0 #28241f,
+                280px 340px 0 0 #28241f,
+                120px 360px 0 0 #28241f,
+                140px 360px 0 0 #28241f,
+                160px 360px 0 0 #4c4030,
+                180px 360px 0 0 #4c4030,
+                200px 360px 0 0 #4c4030,
+                220px 360px 0 0 #4c4030,
+                240px 360px 0 0 #4c4030,
+                260px 360px 0 0 #28241f,
+                100px 380px 0 0 #28241f,
+                120px 380px 0 0 #28241f,
+                140px 380px 0 0 #28241f,
+                160px 380px 0 0 #28241f,
+                180px 380px 0 0 #4c4030,
+                200px 380px 0 0 #4c4030,
+                220px 380px 0 0 #4c4030,
+                240px 380px 0 0 #28241f,
+                260px 380px 0 0 #28241f,
+                280px 380px 0 0 #28241f,
+                80px 400px 0 0 #28241f,
+                100px 400px 0 0 #28241f,
+                120px 400px 0 0 #28241f,
+                140px 400px 0 0 #28241f,
+                180px 400px 0 0 #28241f,
+                200px 400px 0 0 #28241f,
+                240px 400px 0 0 #28241f,
+                260px 400px 0 0 #28241f,
+                280px 400px 0 0 #28241f,
+                300px 400px 0 0 #28241f,
+                60px 420px 0 0 #28241f,
+                80px 420px 0 0 #28241f,
+                100px 420px 0 0 #28241f,
+                120px 420px 0 0 #28241f,
+                60px 440px 0 0 #28241f,
+                80px 440px 0 0 #28241f,
+                100px 440px 0 0 #28241f,
+                60px 460px 0 0 #28241f,
+                80px 460px 0 0 #28241f;
+        }
+
+        /* Humo del cigarro */
+        div.smoke{
+            position: absolute;
+            left: 420px; /* columna 21 */
+            top: 280px;  /* justo encima de la punta (fila 14) */
+            width: 20px;
+            height: 20px;
+            z-index: 3;
+            pointer-events: none;
+        }
+        div.smoke i{
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background-color: #8f8a80;
+            opacity: 0;
+            animation: smoke-rise 4s steps(8) infinite;
+        }
+        div.smoke i:nth-child(2){ animation-delay: 1.3s; }
+        div.smoke i:nth-child(3){ animation-delay: 2.6s; }
+
+        @keyframes smoke-rise{
+            0%   { transform: translate(0, 0);       opacity: 0; }
+            15%  { transform: translate(0, -20px);   opacity: 0.8; }
+            35%  { transform: translate(20px, -60px); opacity: 0.7; }
+            60%  { transform: translate(0, -100px);  opacity: 0.5; }
+            80%  { transform: translate(20px, -140px); opacity: 0.25; }
+            100% { transform: translate(0, -180px);  opacity: 0; }
         }
     </style>
 </head>
@@ -58,6 +271,7 @@
             <figure class="frame">
                 <div class="smokingrat"></div>
                 <div class="squares"></div>
+                <div class="smoke"><i></i><i></i><i></i></div>
             </figure>
         </section>
     </main>
